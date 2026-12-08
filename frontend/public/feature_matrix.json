@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-10-12",
+  "last_updated": "2026-12-08",
   "versions": [
     "8.1",
     "8.2",
@@ -20,7 +20,8 @@
     "15",
     "16",
     "17",
-    "18"
+    "18",
+    "19"
   ],
   "features": [
     {
@@ -42,7 +43,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/64-bit-large-objects/"
     },
@@ -71,7 +73,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/explicit-locking.html#ADVISORY-LOCKS"
     },
@@ -94,7 +97,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/custom-background-workers/"
     },
@@ -121,7 +125,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/disk-based-fsm/"
     },
@@ -143,7 +148,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/dynamic-background-workers/"
     },
@@ -169,9 +175,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/explain-buffers-support/"
+    },
+    {
+      "id": "explain_io",
+      "name": "EXPLAIN (IO)",
+      "category": "Backend",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/explain-io/"
     },
     {
       "id": "explain_memory",
@@ -181,7 +199,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/explain-memory/"
     },
@@ -193,7 +212,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/explain-serialize-support/"
     },
@@ -209,7 +229,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/explain-wal-support/"
     },
@@ -223,7 +244,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/jsonlog-logging-format/"
     },
@@ -251,7 +273,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/loadable-plugin-infrastructure-for-monitoring-the-planner/"
     },
@@ -277,7 +300,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/payload-support-for-listennotify/"
     },
@@ -289,7 +313,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/monitoring-stats.html#MONITORING-PG-STAT-CHECKPOINTER-VIEW"
     },
@@ -302,9 +327,32 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/monitoring-stats.html#MONITORING-PG-STAT-IO-VIEW"
+    },
+    {
+      "id": "pg_stat_lock_system_view",
+      "name": "pg_stat_lock system view",
+      "category": "Backend",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/docs/19/monitoring-stats.html#PG-STAT-LOCK-VIEW"
+    },
+    {
+      "id": "pg_stat_recovery_system_view",
+      "name": "pg_stat_recovery system view",
+      "category": "Backend",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/docs/19/monitoring-stats.html#PG-STAT-RECOVERY-VIEW"
     },
     {
       "id": "pg_wait_events_system_view",
@@ -314,7 +362,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/view-pg-wait-events.html"
     },
@@ -328,7 +377,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/server-statistics-in-shared-memory/"
     },
@@ -358,7 +408,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/information-schema.html"
     },
@@ -381,9 +432,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/support-for-anonymous-shared-memory/"
+    },
+    {
+      "id": "wal_full_page_image_size_reporting",
+      "name": "WAL full page image size reporting",
+      "category": "Backend",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/wal-full-page-image-size-reporting/"
     },
     {
       "id": "xml_json_and_yaml_output_for_explain",
@@ -407,7 +470,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/xml-json-and-yaml-output-for-explain/"
     },
@@ -435,7 +499,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/arrays-of-compound-types/"
     },
@@ -465,7 +530,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/arrays.html"
     },
@@ -493,7 +559,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/datatype-enum.html"
     },
@@ -521,7 +588,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/datatype-uuid.html"
     },
@@ -540,7 +608,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/10/static/datatype-net-types.html#datatype-macaddr8"
     },
@@ -555,7 +624,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/14/rangetypes.html#RANGETYPES-BUILTIN"
     },
@@ -584,7 +654,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/nulls-in-array/"
     },
@@ -604,9 +675,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/phrase-search/"
+    },
+    {
+      "id": "random_for_dates_and_timestamps",
+      "name": "random() for dates and timestamps",
+      "category": "Data Types, Functions, & Operators",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/random-for-dates-and-timestamps/"
     },
     {
       "id": "range_types",
@@ -628,7 +711,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.2/static/rangetypes.html"
     },
@@ -652,7 +736,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/smallserial-type/"
     },
@@ -680,7 +765,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/type-modifier-support/"
     },
@@ -691,7 +777,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/functions-uuid.html#FUNC_UUID_GEN_TABLE"
     },
@@ -719,7 +806,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/datatype-xml.html"
     },
@@ -740,7 +828,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/brin-intro.html"
     },
@@ -755,7 +844,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/14/btree-implementation.html#BTREE-DELETION"
     },
@@ -771,7 +861,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/btree-implementation.html#BTREE-DEDUPLICATION"
     },
@@ -801,7 +892,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/concurrent-gist-indexes/"
     },
@@ -819,7 +911,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/covering-indexes-for-b-trees-include/"
     },
@@ -836,7 +929,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/covering-indexes-for-gist-include/"
     },
@@ -862,7 +956,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/deferrable-unique-constraints/"
     },
@@ -888,7 +983,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/exclusion-constraints/"
     },
@@ -917,7 +1013,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/gin.html"
     },
@@ -944,7 +1041,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/gin-implementation.html#GIN-PARTIAL-MATCH"
     },
@@ -966,7 +1064,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/gin-index-performance-and-size-improvements/"
     },
@@ -996,7 +1095,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/gist.html"
     },
@@ -1026,7 +1126,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/indexes-expressional.html"
     },
@@ -1050,7 +1151,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/index-only-scans/"
     },
@@ -1071,7 +1173,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/index-only-scans-on-gist/"
     },
@@ -1099,7 +1202,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/index-support-for-is-null/"
     },
@@ -1129,7 +1233,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/in-memory-bitmap-indexes/"
     },
@@ -1154,7 +1259,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/k-nearest-neighbor-gist-support/"
     },
@@ -1171,7 +1277,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/k-nearest-neighbor-sp-gist-support/"
     },
@@ -1200,7 +1307,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/non-blocking-create-index/"
     },
@@ -1219,7 +1327,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-b-tree-index-scans/"
     },
@@ -1231,7 +1340,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -1249,7 +1359,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -1260,7 +1371,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -1271,7 +1383,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/skip-scan-on-multicolumn-b-tree-indexes/"
     },
@@ -1295,7 +1408,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/spgist.html"
     },
@@ -1318,7 +1432,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sp-gist-indexes-for-range-types/"
     },
@@ -1332,7 +1447,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/unique-nulls-not-distinct/"
     },
@@ -1351,7 +1467,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/wal-support-for-hash-indexes/"
     },
@@ -1364,7 +1481,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/functions-aggregate.html#id-1.5.8.27.5.2.4.1.1.1.1"
     },
@@ -1380,7 +1498,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/sql-select.html#SQL-LIMIT"
     },
@@ -1401,9 +1520,32 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/queries-table-expressions.html#QUERIES-GROUPING-SETS"
+    },
+    {
+      "id": "ignore_nulls_respect_nulls_for_window_functions",
+      "name": "IGNORE NULLS / RESPECT NULLS for window functions",
+      "category": "SQL",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/ignore-nulls-respect-nulls-for-window-functions/"
+    },
+    {
+      "id": "insert_on_conflict_do_select",
+      "name": "INSERT ... ON CONFLICT DO SELECT",
+      "category": "SQL",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/insert-on-conflict-do-select/"
     },
     {
       "id": "insertupdatedelete_returning",
@@ -1430,7 +1572,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-insert.html"
     },
@@ -1453,7 +1596,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/lateral-clause/"
     },
@@ -1467,7 +1611,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/sql-merge.html"
     },
@@ -1479,7 +1624,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/merge-returning/"
     },
@@ -1508,7 +1654,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-values.html"
     },
@@ -1521,7 +1668,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/non-decimal-integer-literals/"
     },
@@ -1549,7 +1697,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-select.html"
     },
@@ -1564,7 +1713,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/range_agg-range-type-aggregation-function/"
     },
@@ -1591,7 +1741,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/queries-with.html"
     },
@@ -1605,7 +1756,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/regexp_count-regexp_instr-regexp_like/"
     },
@@ -1616,7 +1768,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/dml-returning.html"
     },
@@ -1645,7 +1798,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -1668,7 +1822,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/select-for-no-key-updateselect-for-key-share-lock-modes/"
     },
@@ -1695,7 +1850,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -1708,7 +1864,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/functions-info.html#id-1.5.8.32.3.4.2.2.24.1.1.1"
     },
@@ -1735,7 +1892,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/table-statement/"
     },
@@ -1748,7 +1906,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/underscores-_-for-thousands-separators/"
     },
@@ -1775,7 +1934,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/unnestarray_agg/"
     },
@@ -1796,7 +1956,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/upsert-insert-on-conflict-do/"
     },
@@ -1823,7 +1984,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/tutorial-window.html"
     },
@@ -1845,7 +2007,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-expressions.html#SYNTAX-AGGREGATES"
     },
@@ -1867,7 +2030,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/queries-table-expressions.html#QUERIES-TABLEFUNCTIONS"
     },
@@ -1894,7 +2058,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/queries-with.html"
     },
@@ -1919,7 +2084,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/writable-with-queries-common-table-expressions/"
     },
@@ -1943,7 +2109,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-object-if-exists/"
     },
@@ -1968,7 +2135,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-table-add-uniqueprimary-key-using-index/"
     },
@@ -1982,7 +2150,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-table-set-access-method/"
     },
@@ -2003,7 +2172,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-table-set-logged-unlogged/"
     },
@@ -2033,7 +2203,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/changing-column-types-alter-table-alter-column-type/"
     },
@@ -2050,7 +2221,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/12/sql-create-access-method.html"
     },
@@ -2074,7 +2246,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -2103,7 +2276,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-commands.html"
     },
@@ -2133,7 +2307,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-createtable.html"
     },
@@ -2150,7 +2325,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/sql-reindex.html#SQL-REINDEX-CONCURRENTLY"
     },
@@ -2167,7 +2343,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/ddl-generated-columns.html"
     },
@@ -2178,7 +2355,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/temporal-constraints/"
     },
@@ -2204,7 +2382,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/typed-tables/"
     },
@@ -2215,7 +2394,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/ddl-generated-columns.html"
     },
@@ -2236,7 +2416,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/abbreviated-keys/"
     },
@@ -2264,7 +2445,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/asynchronous-commit/"
     },
@@ -2275,7 +2457,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/asynchronous-io-aio/"
     },
@@ -2303,9 +2486,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/automatic-plan-invalidation/"
+    },
+    {
+      "id": "automatic_scaling_of_io_workers",
+      "name": "Automatic scaling of I/O workers",
+      "category": "Performance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/automatic-scaling-of-io-workers/"
     },
     {
       "id": "background_checkpointer",
@@ -2327,7 +2522,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/background-checkpointer/"
     },
@@ -2357,7 +2553,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/runtime-config-resource.html"
     },
@@ -2379,7 +2576,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/base-backup-throttling/"
     },
@@ -2396,7 +2594,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-statistics-most-common-values-mcv-statistics/"
     },
@@ -2415,7 +2614,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-statistics-multicolumn/"
     },
@@ -2431,7 +2631,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-statistics-or-and-inany-statistics/"
     },
@@ -2459,7 +2660,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/cross-datatype-hashing-support/"
     },
@@ -2487,9 +2689,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/distributed-checkpointing/"
+    },
+    {
+      "id": "eager_aggregation",
+      "name": "Eager aggregation",
+      "category": "Performance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/eager-aggregation/"
     },
     {
       "id": "foreign_keys_marked_as_not_valid",
@@ -2512,7 +2726,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-keys-marked-as-not-valid/"
     },
@@ -2532,7 +2747,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/frozen-page-map/"
     },
@@ -2560,7 +2776,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/textsearch.html"
     },
@@ -2576,7 +2793,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/hash-aggregation-can-use-disk/"
     },
@@ -2603,7 +2821,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/hashing-support-for-distinctunionintersectexcept/"
     },
@@ -2628,7 +2847,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/hashing-support-for-full-outer-join-left-outer-join-and-right-outer-join/"
     },
@@ -2656,7 +2876,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/heap-only-tuples-hot/"
     },
@@ -2670,7 +2891,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/improved-performance-for-sorts-exceeding-working-memory/"
     },
@@ -2684,7 +2906,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/improved-window-function-performance/"
     },
@@ -2700,7 +2923,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/runtime-config-query.html#GUC-ENABLE-INCREMENTAL-SORT"
     },
@@ -2713,7 +2937,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/incremental-sort-for-select-distinct/"
     },
@@ -2728,7 +2953,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/incremental-sort-for-window-functions/"
     },
@@ -2745,7 +2971,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/inlined-with-queries-common-table-expressions/"
     },
@@ -2775,7 +3002,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/inlining-of-sql-functions/"
     },
@@ -2793,9 +3021,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/jit.html"
+    },
+    {
+      "id": "listennotify_scalability",
+      "name": "LISTEN/NOTIFY scalability",
+      "category": "Performance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/listennotify-scalability/"
     },
     {
       "id": "load_balancing_for_libpq_psql",
@@ -2806,7 +3046,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/libpq-connect.html#LIBPQ-CONNECT-LOAD-BALANCE-HOSTS"
     },
@@ -2821,7 +3062,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/lz4-compression-for-toast-tables/"
     },
@@ -2845,7 +3087,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/multi-core-scalability-for-read-only-workloads/"
     },
@@ -2873,9 +3116,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/multiple-temporary-tablespaces/"
+    },
+    {
+      "id": "not_in_converted_to_anti_joins",
+      "name": "NOT IN converted to anti-joins",
+      "category": "Performance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/not-in-converted-to-anti-joins/"
     },
     {
       "id": "outer_join_reordering",
@@ -2902,7 +3157,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/outer-join-reordering/"
     },
@@ -2921,7 +3177,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-bitmap-heap-scans/"
     },
@@ -2934,7 +3191,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-full-and-right-joins/"
     },
@@ -2954,7 +3212,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/parallel-plans.html#PARALLEL-SCANS"
     },
@@ -2972,7 +3231,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/parallel-plans.html#PARALLEL-JOINS"
     },
@@ -2992,7 +3252,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-join-aggregate/"
     },
@@ -3011,7 +3272,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-merge-joins/"
     },
@@ -3031,7 +3293,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-query/"
     },
@@ -3045,7 +3308,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-select-distinct/"
     },
@@ -3073,7 +3337,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/partial-sort-capability-top-n-sorting/"
     },
@@ -3088,9 +3353,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/14/libpq-pipeline-mode.html"
+    },
+    {
+      "id": "query_plan_management_pg_plan_advice_pg_stash_advice",
+      "name": "Query plan management (pg_plan_advice, pg_stash_advice)",
+      "category": "Performance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/query-plan-management-pg_plan_advice-pg_stash_advice/"
     },
     {
       "id": "reduced_lock_levels_for_alter_table_commands",
@@ -3110,7 +3387,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/reduced-lock-levels-for-alter-table-commands/"
     },
@@ -3140,7 +3418,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -3166,7 +3445,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/set-costs-specific-to-tablespaces/"
     },
@@ -3196,7 +3476,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/shared-row-level-locking/"
     },
@@ -3209,7 +3490,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/simd-support-for-arm/"
     },
@@ -3222,7 +3504,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/simd-support-for-x86/"
     },
@@ -3243,7 +3526,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/skip-locked-clause/"
     },
@@ -3271,7 +3555,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/synchronized-sequential-scanning/"
     },
@@ -3292,7 +3577,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/tablesample-clause/"
     },
@@ -3322,7 +3608,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-createtablespace.html"
     },
@@ -3347,7 +3634,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/unlogged-tables/"
     },
@@ -3372,7 +3660,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/wal-buffer-auto-tuning/"
     },
@@ -3395,7 +3684,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/improved-set-of-json-functions-and-operators/"
     },
@@ -3417,7 +3707,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/datatype-json.html"
     },
@@ -3438,7 +3729,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/jsonb-modifying-operators-and-functions/"
     },
@@ -3453,7 +3745,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/14/datatype-json.html#JSONB-SUBSCRIPTING"
     },
@@ -3477,7 +3770,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/datatype-json.html"
     },
@@ -3490,7 +3784,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sqljson-constructors/"
     },
@@ -3506,7 +3801,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sqljson-datetime/"
     },
@@ -3519,7 +3815,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sqljson-is-json/"
     },
@@ -3531,7 +3828,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/functions-json.html#FUNCTIONS-SQLJSON-TABLE"
     },
@@ -3548,9 +3846,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/functions-json.html#FUNCTIONS-SQLJSON-PATH"
+    },
+    {
+      "id": "sqljson_path_string_methods",
+      "name": "SQL/JSON path string methods",
+      "category": "JSON",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sqljson-path-string-methods/"
     },
     {
       "id": "sqljson_query_functions",
@@ -3560,7 +3870,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/functions-json.html#FUNCTIONS-SQLJSON-QUERYING"
     },
@@ -3577,7 +3888,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/accelerated-partition-pruning/"
     },
@@ -3596,7 +3908,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/10/static/ddl-partitioning.html#ddl-partitioning-declarative"
     },
@@ -3614,7 +3927,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/default-partition/"
     },
@@ -3631,7 +3945,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-key-references-for-partitioned-tables/"
     },
@@ -3652,7 +3967,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-table-inheritance/"
     },
@@ -3670,7 +3986,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -3688,7 +4005,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/partition-pruning-during-query-execution/"
     },
@@ -3706,7 +4024,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -3736,7 +4055,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/ddl-partitioning.html"
     },
@@ -3754,7 +4074,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/update-on-a-partition-key/"
     },
@@ -3777,7 +4098,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/rules-materializedviews.html"
     },
@@ -3799,7 +4121,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/materialized-views-with-concurrent-refresh/"
     },
@@ -3813,7 +4136,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/security-invoker-views/"
     },
@@ -3843,7 +4167,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/temporary-views/"
     },
@@ -3866,7 +4191,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/updatable-views/"
     },
@@ -3888,7 +4214,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/with-check-clause/"
     },
@@ -3902,7 +4229,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-subscription-skip/"
     },
@@ -3926,7 +4254,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/cascading-streaming-replication/"
     },
@@ -3942,9 +4271,43 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/runtime-config-replication.html#GUC-MAX-SLOT-WAL-KEEP-SIZE"
+    },
+    {
+      "id": "create_publication_for_all_tables_except",
+      "name": "CREATE PUBLICATION ... FOR ALL TABLES EXCEPT",
+      "category": "Replication",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-publication-for-all-tables-except/"
+    },
+    {
+      "id": "create_subscription_server",
+      "name": "CREATE SUBSCRIPTION ... SERVER",
+      "category": "Replication",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-subscription-server/"
+    },
+    {
+      "id": "enable_logical_replication_without_a_restart",
+      "name": "Enable logical replication without a restart",
+      "category": "Replication",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/enable-logical-replication-without-a-restart/"
     },
     {
       "id": "failover_support_for_logical_replication_slots",
@@ -3954,7 +4317,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/logical-replication-failover.html"
     },
@@ -3973,7 +4337,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/logical-replication.html"
     },
@@ -3986,7 +4351,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/sql-createsubscription.html#SQL-CREATESUBSCRIPTION-WITH-ORIGIN"
     },
@@ -4000,7 +4366,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-column-lists/"
     },
@@ -4016,7 +4383,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-for-partitioned-tables/"
     },
@@ -4029,9 +4397,21 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-from-standbys/"
+    },
+    {
+      "id": "logical_replication_of_sequences",
+      "name": "Logical replication of sequences",
+      "category": "Replication",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-of-sequences/"
     },
     {
       "id": "logical_replication_of_stored_generated_columns",
@@ -4040,7 +4420,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-of-stored-generated-columns/"
     },
@@ -4053,7 +4434,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/sql-createsubscription.html#SQL-CREATESUBSCRIPTION-WITH-BINARY"
     },
@@ -4066,7 +4448,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-lookups-with-additional-indexes/"
     },
@@ -4079,7 +4462,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/sql-createsubscription.html#SQL-CREATESUBSCRIPTION-WITH-STREAMING"
     },
@@ -4093,7 +4477,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-publish-all-tables-in-schema/"
     },
@@ -4107,7 +4492,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/logical-replication-row-filter.html"
     },
@@ -4119,7 +4505,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-slots-migrate-through-pg_upgrade-migrate/"
     },
@@ -4134,7 +4521,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-stream-in-progress-transactions/"
     },
@@ -4148,7 +4536,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-subscriber-can-disable-on-error/"
     },
@@ -4159,7 +4548,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/logical-replication-write-conflict-logging/"
     },
@@ -4178,7 +4568,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/quorum-commit-for-synchronous-replication/"
     },
@@ -4200,7 +4591,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.4/static/warm-standby.html#STREAMING-REPLICATION-SLOTS"
     },
@@ -4223,7 +4615,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/streaming-only-cascading-replication/"
     },
@@ -4249,7 +4642,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/streaming-replication/"
     },
@@ -4274,9 +4668,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/synchronous-replication/"
+    },
+    {
+      "id": "wait_for_lsn",
+      "name": "WAIT FOR LSN",
+      "category": "Replication",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/wait-for-lsn/"
     },
     {
       "id": "archive_modules",
@@ -4288,7 +4694,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/archive-modules.html"
     },
@@ -4311,7 +4718,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/checksum-on-data-pages/"
     },
@@ -4328,7 +4736,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/enabledisable-page-checksums-in-an-offline-cluster/"
     },
@@ -4348,7 +4757,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/generic-wal-facility/"
     },
@@ -4374,7 +4784,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/hot-standby/"
     },
@@ -4388,7 +4799,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/runtime-config-wal.html#GUC-WAL-COMPRESSION"
     },
@@ -4409,7 +4821,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/min_wal_size-max_wal_size/"
     },
@@ -4429,7 +4842,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/multiple-synchronous-standbys/"
     },
@@ -4454,7 +4868,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/named-restore-points/"
     },
@@ -4477,7 +4892,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-pg_dump/"
     },
@@ -4504,7 +4920,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-restore/"
     },
@@ -4518,7 +4935,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_basebackup-client-decompression/"
     },
@@ -4530,7 +4948,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_basebackup-incremental-backup/"
     },
@@ -4544,7 +4963,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_basebackup-server-side-compression/"
     },
@@ -4569,7 +4989,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_basebackup-tool/"
     },
@@ -4581,7 +5002,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_dump-pg_dumpall-pg_restore-filter/"
     },
@@ -4605,7 +5027,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/app-pgreceivewal.html"
     },
@@ -4635,7 +5058,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/continuous-archiving.html"
     },
@@ -4649,7 +5073,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/runtime-config-wal.html#GUC-RECOVERY-PREFETCH"
     },
@@ -4669,7 +5094,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/remote_apply-mode/"
     },
@@ -4691,7 +5117,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/time-delayed-standbys/"
     },
@@ -4707,7 +5134,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/app-pgverifybackup.html"
     },
@@ -4736,7 +5164,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/warm-standby.html"
     },
@@ -4747,7 +5176,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_upgrade-swap/"
     },
@@ -4758,7 +5188,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/planner-statistics-preserved-on-major-version-upgrade/"
     },
@@ -4781,7 +5212,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/copy-fromto-stdinstdout/"
     },
@@ -4798,7 +5230,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/copy-from-where/"
     },
@@ -4810,9 +5243,21 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/copy-on_error/"
+    },
+    {
+      "id": "copy_to_json_format",
+      "name": "COPY TO JSON format",
+      "category": "Data Import & Export",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/copy-to-json-format/"
     },
     {
       "id": "copy_with_arbitrary_select",
@@ -4839,7 +5284,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-copy.html"
     },
@@ -4869,7 +5315,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-copy.html"
     },
@@ -4891,7 +5338,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.4/static/sql-altersystem.html"
     },
@@ -4908,7 +5356,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/fractional-input-for-integer-values/"
     },
@@ -4921,7 +5370,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/include-directives-for-pg_hbaconf-and-pg_identconf/"
     },
@@ -4947,7 +5397,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/per-userdatabase-server-configuration-settings/"
     },
@@ -4967,7 +5418,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_config-system-view/"
     },
@@ -4980,7 +5432,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/regular-expression-matching-in-pg_hbaconf-and-pg_identconf/"
     },
@@ -4998,7 +5451,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/sasl-authentication.html#SASL-SCRAM-SHA-256"
     },
@@ -5014,7 +5468,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/13/libpq-connect.html#LIBPQ-CONNECT-CHANNEL-BINDING"
     },
@@ -5027,7 +5482,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/devel/libpq-connect.html#LIBPQ-CONNECT-REQUIRE-AUTH"
     },
@@ -5054,7 +5510,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/column-level-permissions/"
     },
@@ -5080,7 +5537,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/default-permissions/"
     },
@@ -5092,7 +5550,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/libpq-connect.html#LIBPQ-CONNECT-SSLNEGOTIATION"
     },
@@ -5103,7 +5562,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/pgcrypto.html#PGCRYPTO-OPENSSL-SUPPORT-FUNCS"
     },
@@ -5129,7 +5589,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/grantrevoke-on-all-tablessequencesfunctions/"
     },
@@ -5146,7 +5607,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/gssapi-client-and-server-side-encryption/"
     },
@@ -5174,7 +5636,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/gssapi-auth.html"
     },
@@ -5187,7 +5650,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/runtime-config-connection.html#GUC-GSS-ACCEPT-DELEGATION"
     },
@@ -5231,7 +5695,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/large-object-access-controls/"
     },
@@ -5248,7 +5713,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/ldap-server-discovery/"
     },
@@ -5265,7 +5731,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/multifactor-authentication-via-valid-client-ssltls-certificate/"
     },
@@ -5294,7 +5761,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/auth-methods.html#AUTH-LDAP"
     },
@@ -5303,7 +5771,7 @@
       "name": "Native RADIUS authentication",
       "category": "Security",
       "introduced_in": "9.0",
-      "deprecated_in": null,
+      "deprecated_in": "19",
       "present_in": [
         "9.0",
         "9.1",
@@ -5331,7 +5799,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/auth-oauth.html"
     },
@@ -5361,7 +5830,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/per-userdatabase-connection-limits/"
     },
@@ -5381,7 +5851,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/predefined-roles.html"
     },
@@ -5395,7 +5866,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/privileges-for-setting-configuration-parameters/"
     },
@@ -5425,7 +5897,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/roles/"
     },
@@ -5446,7 +5919,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-createpolicy.html"
     },
@@ -5465,7 +5939,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/scram-sha-256-authentication/"
     },
@@ -5491,7 +5966,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/searchbind-mode-operation-for-ldap-authentication/"
     },
@@ -5515,7 +5991,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/security_barrier-option-on-views/"
     },
@@ -5543,9 +6020,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/security-service-provider-interface-sspi/"
+    },
+    {
+      "id": "server_name_indication_sni",
+      "name": "Server Name Indication (SNI)",
+      "category": "Security",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/server-name-indication-sni/"
     },
     {
       "id": "sha_2_encryption_for_password_hashing",
@@ -5554,7 +6043,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/pgcrypto.html#PGCRYPTO-CRYPT-ALGORITHMS"
     },
@@ -5581,7 +6071,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/ssl-certificate-validation-in-libpq/"
     },
@@ -5608,7 +6099,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/ssl-client-certificate-authentication/"
     },
@@ -5633,7 +6125,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sspi-authentication-via-gssapi/"
     },
@@ -5646,7 +6139,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/support-using-the-clients-os-trusted-ca/"
     },
@@ -5657,7 +6151,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/runtime-config-connection.html#GUC-SSL-TLS13-CIPHERS"
     },
@@ -5687,7 +6182,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-declare.html"
     },
@@ -5717,7 +6213,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-savepoint.html"
     },
@@ -5742,7 +6239,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/serializable-snapshot-isolation/"
     },
@@ -5772,7 +6270,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-prepare-transaction.html"
     },
@@ -5800,9 +6299,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-declare.html"
+    },
+    {
+      "id": "autovacuum_prioritization",
+      "name": "Autovacuum prioritization",
+      "category": "VACUUM and Maintenance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/autovacuum-prioritization/"
     },
     {
       "id": "inserted_data_can_trigger_autovacuum",
@@ -5816,7 +6327,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/inserted-data-can-trigger-autovacuum/"
     },
@@ -5846,7 +6358,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/routine-vacuuming.html#AUTOVACUUM"
     },
@@ -5859,9 +6372,21 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/page-freezing-optimizations/"
+    },
+    {
+      "id": "parallelized_autovacuum_for_indexes",
+      "name": "Parallelized autovacuum for indexes",
+      "category": "VACUUM and Maintenance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallelized-autovacuum-for-indexes/"
     },
     {
       "id": "parallelized_vacuum_for_indexes",
@@ -5875,7 +6400,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallelized-vacuum-for-indexes/"
     },
@@ -5896,7 +6422,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-vacuumdb-jobs/"
     },
@@ -5908,9 +6435,21 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/radix-tree-memory-structure-for-vacuum/"
+    },
+    {
+      "id": "repack_concurrently",
+      "name": "REPACK (CONCURRENTLY)",
+      "category": "VACUUM and Maintenance",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/repack-concurrently/"
     },
     {
       "id": "vacuum_emergency_mode",
@@ -5923,7 +6462,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/vacuum-emergency-mode/"
     },
@@ -5950,7 +6490,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/visibility-map-for-vacuuming/"
     },
@@ -5966,7 +6507,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/certificate-authentication-with-postgres_fdw/"
     },
@@ -5977,7 +6519,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-foreign-table-like/"
     },
@@ -5992,7 +6535,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-data-wrapper-query-parallelism/"
     },
@@ -6017,7 +6561,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-data-wrappers/"
     },
@@ -6042,7 +6587,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreign-tables/"
     },
@@ -6063,7 +6609,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.5/static/sql-importforeignschema.html"
     },
@@ -6078,7 +6625,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/import-foreign-table-partitions/"
     },
@@ -6093,7 +6641,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/parallel-query-execution-on-remote-databases/"
     },
@@ -6107,7 +6656,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/15/postgres-fdw.html#id-1.11.7.47.11.7"
     },
@@ -6127,7 +6677,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/postgres_fdw-pushdown/"
     },
@@ -6138,9 +6689,21 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/postgres-fdw.html#POSTGRES-FDW-OPTION-USE-SCRAM-PASSTHROUGH"
+    },
+    {
+      "id": "postgres_fdw_statistics_import",
+      "name": "postgres_fdw statistics import",
+      "category": "Foreign Data Wrappers",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/about/featurematrix/detail/postgres_fdw-statistics-import/"
     },
     {
       "id": "postgresql_foreign_data_wrapper",
@@ -6161,7 +6724,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/postgres-fdw.html"
     },
@@ -6184,7 +6748,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/writable-foreign-data-wrappers/"
     },
@@ -6214,7 +6779,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/alter-table-enabledisable-trigger/"
     },
@@ -6242,7 +6808,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/sql-altertable.html"
     },
@@ -6257,7 +6824,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/begin-atomic-function-bodies/"
     },
@@ -6275,7 +6843,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/11/static/sql-call.html"
     },
@@ -6301,7 +6870,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/column-level-triggers/"
     },
@@ -6319,7 +6889,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/11/static/sql-createprocedure.html"
     },
@@ -6342,7 +6913,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/event-triggers/"
     },
@@ -6364,7 +6936,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/filter-clause-for-aggregate-functions/"
     },
@@ -6390,7 +6963,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/order-by-support-within-aggregates/"
     },
@@ -6418,7 +6992,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/per-function-guc-settings/"
     },
@@ -6445,7 +7020,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/per-function-statistics/"
     },
@@ -6472,7 +7048,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/return-query-execute/"
     },
@@ -6499,7 +7076,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/returns-table/"
     },
@@ -6529,7 +7107,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/statement-level-triggers/"
     },
@@ -6556,7 +7135,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/statement-level-truncate-triggers/"
     },
@@ -6581,7 +7161,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/triggers-on-views/"
     },
@@ -6608,7 +7189,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/variadic-functions/"
     },
@@ -6634,7 +7216,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/when-clause-for-create-trigger/"
     },
@@ -6661,7 +7244,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/case-in-plpgsql/"
     },
@@ -6691,7 +7275,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/plpgsql-control-structures.html#id-1.8.8.8.7.6"
     },
@@ -6712,7 +7297,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.5/static/sql-createtransform.html"
     },
@@ -6738,7 +7324,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/do-statement-for-plperl/"
     },
@@ -6764,9 +7351,21 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/do-statement-for-plpgsql/"
+    },
+    {
+      "id": "event_triggers_for_plpython",
+      "name": "Event triggers for PL/Python",
+      "category": "Procedural Languages",
+      "introduced_in": "19",
+      "deprecated_in": null,
+      "present_in": [
+        "19"
+      ],
+      "docs_url": "https://www.postgresql.org/docs/19/plpython-event-trigger.html"
     },
     {
       "id": "exception_support_in_plpgsql",
@@ -6794,7 +7393,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/exception-support-in-plpgsql/"
     },
@@ -6821,7 +7421,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -6846,7 +7447,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/foreach-in-array-in-plpgsql/"
     },
@@ -6876,7 +7478,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -6906,7 +7509,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/named-parameters/"
     },
@@ -6934,7 +7538,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/non-superuser-language-creation/"
     },
@@ -6960,7 +7565,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/plpgsql-installed-by-default/"
     },
@@ -6990,7 +7596,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -7016,7 +7623,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/python-3-support-for-plpython/"
     },
@@ -7044,7 +7652,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -7059,7 +7668,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/query-parallelism-for-return-query/"
     },
@@ -7087,7 +7697,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/return-query-in-plpgsql/"
     },
@@ -7115,7 +7726,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/rows-and-cost-specification-for-functions/"
     },
@@ -7143,7 +7755,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/scrollable-and-updatable-cursor-support-for-plpgsql/"
     },
@@ -7173,7 +7786,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sqlerrmsqlstate-for-plpgsql/"
     },
@@ -7199,7 +7813,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -7226,7 +7841,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/user-defined-exceptions/"
     },
@@ -7256,7 +7872,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/validator-function-for-plperl/"
     },
@@ -7276,7 +7893,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/create-extension-cascade/"
     },
@@ -7301,7 +7919,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/external-extensions.html"
     },
@@ -7317,7 +7936,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/trusted-extensions/"
     },
@@ -7329,7 +7949,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/built-in-platform-independent-immutable-collation/"
     },
@@ -7340,7 +7961,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/functions-string.html#id-1.5.8.10.7.2.2.8.1.1.1"
     },
@@ -7365,7 +7987,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/column-level-collation-support/"
     },
@@ -7392,7 +8015,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/database-level-collation/"
     },
@@ -7406,7 +8030,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/default-icu-collations-for-clustersdatabases/"
     },
@@ -7434,7 +8059,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": null
     },
@@ -7453,7 +8079,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/collation.html#id-1.6.10.4.5.7.5"
     },
@@ -7464,7 +8091,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/collation.html#COLLATION-NONDETERMINISTIC"
     },
@@ -7494,7 +8122,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/multibyte-encoding-support-incl-utf8/"
     },
@@ -7524,7 +8153,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://babel.postgresql.org/"
     },
@@ -7541,7 +8171,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/12/collation.html#COLLATION-NONDETERMINISTIC"
     },
@@ -7552,7 +8183,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/collation.html#COLLATION-MANAGING-STANDARD"
     },
@@ -7579,7 +8211,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/unicode-string-literals-and-identifiers/"
     },
@@ -7609,7 +8242,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/utf8-support-on-windows/"
     },
@@ -7639,7 +8273,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/pgbench.html"
     },
@@ -7651,7 +8286,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/app-pgcombinebackup.html"
     },
@@ -7663,7 +8299,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/app-pgcreatesubscriber.html"
     },
@@ -7685,7 +8322,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/9.4/static/pgprewarm.html"
     },
@@ -7706,7 +8344,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/app-pgrewind.html"
     },
@@ -7755,7 +8394,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/pgupgrade.html"
     },
@@ -7774,7 +8414,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/pgwaldump.html"
     },
@@ -7786,7 +8427,8 @@
       "deprecated_in": null,
       "present_in": [
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/17/app-pgwalsummary.html"
     },
@@ -7813,7 +8455,8 @@
       "present_in": [
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/16/app-psql.html#APP-PSQL-META-COMMAND-BIND"
     },
@@ -7827,7 +8470,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/psql-dconfig/"
     },
@@ -7838,7 +8482,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/psql-pipeline-queries/"
     },
@@ -7849,7 +8494,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/psql-named-prepared-statements/"
     },
@@ -7876,7 +8522,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/version-aware-psql/"
     },
@@ -7928,7 +8575,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/auth-delay.html"
     },
@@ -7955,7 +8603,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/auto-explain.html"
     },
@@ -7982,7 +8631,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/btree-gin.html"
     },
@@ -8012,7 +8662,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/8.3/static/btree-gist.html"
     },
@@ -8039,7 +8690,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/citext.html"
     },
@@ -8069,7 +8721,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/dblink.html"
     },
@@ -8095,7 +8748,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/dblink-asyncronous-notification-support/"
     },
@@ -8120,7 +8774,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/file-fdw.html"
     },
@@ -8150,7 +8805,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/fuzzystrmatch.html"
     },
@@ -8179,7 +8835,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/hstore.html"
     },
@@ -8209,7 +8866,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/intarray.html"
     },
@@ -8238,7 +8896,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/isn.html"
     },
@@ -8258,7 +8917,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/knn-support-for-cube/"
     },
@@ -8288,7 +8948,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/ltree.html"
     },
@@ -8316,7 +8977,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/pageinspect.html"
     },
@@ -8342,7 +9004,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/passwordcheck.html"
     },
@@ -8372,7 +9035,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/pgbuffercache.html"
     },
@@ -8401,7 +9065,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/pgfreespacemap.html"
     },
@@ -8412,7 +9077,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/pglogicalinspect.html"
     },
@@ -8423,7 +9089,8 @@
       "introduced_in": "18",
       "deprecated_in": null,
       "present_in": [
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/18/pgoverexplain.html"
     },
@@ -8450,7 +9117,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/pgstatstatements.html"
     },
@@ -8474,7 +9142,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_stat_statements-improvements/"
     },
@@ -8504,7 +9173,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/pgstattuple.html"
     },
@@ -8534,7 +9204,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/pgtrgm.html"
     },
@@ -8557,7 +9228,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_trgm-regular-expressions-indexing/"
     },
@@ -8571,7 +9243,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/pg_walinspect/"
     },
@@ -8601,7 +9274,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/seg.html"
     },
@@ -8626,7 +9300,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/sepgsql.html"
     },
@@ -8655,7 +9330,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/sslinfo.html"
     },
@@ -8685,7 +9361,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/tablefunc.html"
     },
@@ -8709,7 +9386,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/tcn.html"
     },
@@ -8754,7 +9432,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/unaccent.html"
     },
@@ -8782,7 +9461,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/uuid-ossp.html"
     },
@@ -8825,7 +9505,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/ssl-tcp.html"
     },
@@ -8855,7 +9536,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/ipv6-support/"
     },
@@ -8885,7 +9567,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/docs/current/static/protocol.html"
     },
@@ -8913,7 +9596,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/microsoft-visual-c-support/"
     },
@@ -8943,7 +9627,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/native-windows-port/"
     },
@@ -8969,7 +9654,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/spinlock-support-for-the-superh-hardware-platform/"
     },
@@ -8996,7 +9682,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/sun-studio-compiler-on-linux/"
     },
@@ -9022,7 +9709,8 @@
         "15",
         "16",
         "17",
-        "18"
+        "18",
+        "19"
       ],
       "docs_url": "https://www.postgresql.org/about/featurematrix/detail/windows-x64-support/"
     }
