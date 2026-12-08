@@ -1,6 +1,6 @@
 # pgfeaturediff
 
-**Live at**: [www.pgfeaturediff.com](https://www.pgfeaturediff.com)
+**Live at**: [pgfeaturediff.com](https://pgfeaturediff.com)
 
 Compare PostgreSQL versions to see which features were added, changed, or deprecated between releases.
 
