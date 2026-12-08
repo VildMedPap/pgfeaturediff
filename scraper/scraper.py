@@ -4,7 +4,7 @@
 # dependencies = [
 #   "requests==2.32.3",
 #   "beautifulsoup4==4.12.3",
-#   "lxml==5.3.0",
+#   "lxml==6.2.1",
 #   "jsonschema==4.23.0",
 # ]
 # ///
