@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.pgfeaturediff.com/sitemap.xml
+Sitemap: https://pgfeaturediff.com/sitemap.xml
